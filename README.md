@@ -1,6 +1,6 @@
 # Hallo, ich bin Behrooz! 👋
 
-### Softwareentwickler – KI & Automatisierung | Web-Enthusiast | Prozess-Optimierer
+### KI-Ingenieur & Softwareentwickler | Web-Enthusiast | Prozess-Optimierer
 
 Ich bin ein **KI-Engineer** mit einem starken Fundament in der Webentwicklung und im E-Commerce. Mein Fokus liegt darauf, die Brücke zwischen komplexen KI-Technologien und pragmatischen Geschäftslösungen zu schlagen. Ich liebe es, manuelle Prozesse durch intelligente Workflows und API-Integrationen in effiziente, skalierbare Systeme zu transformieren.
 
@@ -35,7 +35,7 @@ Vom strategischen Unternehmensberater über den kreativen Webdesigner hin zum pa
 
 ### ✨ Ein paar Fun Facts
 - 💡 Ich glaube fest daran, dass **"Verschwendung von Zeit durch manuelle Aufgaben"** ein lösbares Problem ist.
-- ✍️ Im Laufe meiner beruflichen Laufbahn habe ich vielfältige Erfahrungen in der Webentwicklung gesammelt..
+- ✍️ Im Laufe meiner beruflichen Laufbahn habe ich vielfältige Erfahrungen in der Webentwicklung gesammelt.
 - 🏠 Ich lebe im schönen Uelzen und arbeite gerne an der Schnittstelle von Kreativität und Logik.
 
 ---
